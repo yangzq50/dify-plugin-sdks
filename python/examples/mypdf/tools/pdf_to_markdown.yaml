@@ -1,0 +1,26 @@
+identity:
+  author: yangzq50
+  name: pdf_to_markdown
+  label:
+    en_US: PDF to Markdown
+    zh_Hans: PDF转Markdown
+  icon: icon.svg
+description:
+  human:
+    en_US: Extracts text and images from PDF to Markdown.
+    zh_Hans: 从PDF提取文本和图片为Markdown。
+  llm: A tool to extract text and images from PDF to Markdown.
+parameters:
+  - name: file
+    type: file
+    required: true
+    label:
+      en_US: PDF File
+      zh_Hans: PDF文件
+    human_description:
+      en_US: The PDF file to process
+      zh_Hans: 要处理的PDF文件
+    form: llm
+extra:
+  python:
+    source: tools/pdf_to_markdown.py

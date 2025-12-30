@@ -1,0 +1,25 @@
+identity:
+  author: yangzq50
+  name: mypdf
+  label:
+    en_US: MyPDF
+    zh_Hans: MyPDF
+  description:
+    en_US: PDF tools with ConvertAPI and pypdfium2 fallback
+    zh_Hans: 包含ConvertAPI和pypdfium2回退的PDF工具
+  icon: icon.svg
+credentials_for_provider:
+  convertapi_secret:
+    type: secret-input
+    required: false
+    label:
+      en_US: ConvertAPI Secret
+      zh_Hans: ConvertAPI Secret
+    help:
+      en_US: Secret for convertapi.com (optional, fallback to local pypdfium2)
+      zh_Hans: convertapi.com的Secret（可选，回退到本地pypdfium2）
+extra:
+  python:
+    source: provider/mypdf.py
+tools:
+  - tools/pdf_to_markdown.yaml

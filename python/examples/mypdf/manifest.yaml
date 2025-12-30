@@ -1,0 +1,35 @@
+author: yangzq50
+created_at: "2024-12-30T00:00:00Z"
+description:
+  en_US: Extract text and images from PDF to Markdown.
+  zh_Hans: 从PDF提取文本和图片为Markdown。
+icon: icon.svg
+label:
+  en_US: MyPDF
+  zh_Hans: MyPDF
+meta:
+  arch:
+    - amd64
+    - arm64
+  runner:
+    entrypoint: main
+    language: python
+    version: "3.12"
+  version: 0.0.1
+  minimum_dify_version: 1.7.0
+name: mypdf
+plugins:
+  tools:
+    - provider/mypdf.yaml
+resource:
+  memory: 1048576
+  permission:
+    model:
+      enabled: false
+      llm: false
+    tool:
+      enabled: true
+tags:
+  - utilities
+type: plugin
+version: 0.0.1
